@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>選手一覧 | MLBScopeJAPAN</title>
+<meta name="description" content="日本人メジャーリーガー全員の一覧。出場中の選手とデビュー待ちの選手を、所属チーム・ポジション・年齢・今季の主な成績つきで掲載。">
+<link rel="canonical" href="https://daigorou-addon.github.io/mlb-scope-japan/players.html">
+<meta property="og:title" content="選手一覧 | MLBScopeJAPAN">
+<meta property="og:description" content="日本人メジャーリーガー全員の一覧。出場中の選手とデビュー待ちの選手を、所属チーム・ポジション・年齢・今季の主な成績つきで掲載。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://daigorou-addon.github.io/mlb-scope-japan/players.html">
+<meta property="og:site_name" content="MLBScopeJAPAN">
+<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://daigorou-addon.github.io/mlb-scope-japan/assets/og-image.png">
+<meta name="twitter:image" content="https://daigorou-addon.github.io/mlb-scope-japan/assets/og-image.png">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<script src="assets/theme.js"></script>
+</head>
+<body data-title-key="titlePlayers">
+<header class="site"><div class="inner">
+  <a class="logo" href="index.html">MLB<span class="red">Scope</span>JAPAN<small data-i18n="tagline">日本人メジャーリーガー全員を追う</small></a>
+  <nav class="main">
+    <a href="players.html" class="on" data-i18n="navPlayers">選手一覧</a>
+    <a href="ranking.html" data-i18n="navRanking">成績ランキング</a>
+    <a href="standings.html" data-i18n="navStandings">順位表</a>
+  </nav><button id="themeBtn" type="button" aria-label="テーマ切替" title="表示テーマを切り替え"></button>
+</div></header>
+
+<main class="wrap">
+  <p class="sub" style="margin-top:14px"><a href="index.html" data-i18n="backTop">← トップへ戻る</a></p>
+  <h1 class="page" id="page-title">選手一覧</h1>
+  <p class="sub" id="players-note"></p>
+  <div class="tabs" id="filter-chips">
+    <button data-filter="all" class="on" data-i18n="chipAll">すべて</button>
+    <button data-filter="pitcher" data-i18n="chipPitchers">投手</button>
+    <button data-filter="fielder" data-i18n="chipFielders">野手</button>
+    <button data-filter="waiting" data-i18n="chipWaiting">デビュー待ち</button>
+  </div>
+  <p class="fnote" data-i18n="waitingNote">※デビュー待ちには、メジャー未デビューの選手のほか、現在所属チームが未定のベテラン選手も含まれます。</p>
+  <div id="tbl"></div>
+</main>
+
+<footer class="wrap foot"><a class="btn sm" href="https://daigorou-addon.github.io/daigorou-tools/" target="_blank" rel="noopener">Daigorou-Tools</a><br>
+<span data-i18n="footerDisclaimer">MLBScopeJAPAN — MLB公式APIから取得した情報のみを表示します。日本人選手のみを対象としています。本サイトは個人運営の非営利サイトで、MLB Advanced Mediaとは関係のない非公式サイトです。データの権利はMLB Advanced Mediaに帰属します。</span><br>
+<a href="sitemap.xml">sitemap</a> · <a href="terms.html" data-i18n="footerTerms">利用規約</a> · <a href="privacy.html" data-i18n="footerPrivacy">プライバシーポリシー</a> · <span data-i18n="footerDataNote">データはサーバー側で定期取得しキャッシュしています。</span><br>
+Copyright (C) daigorou-tools. All rights reserved.</footer>
+
+<script src="assets/i18n.js"></script>
+<script src="assets/common.js"></script>
+<script src="assets/players.js"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a339323ff21419cac1e2be581c12be9"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
