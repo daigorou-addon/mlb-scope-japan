@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T16:44:29+09:00",
+ "generated_at": "2026-12-08T15:27:42+09:00",
  "season": "2026",
  "source": "MLB Stats API (statsapi.mlb.com) / MLB Advanced Media",
  "players": [
@@ -24,6 +24,7 @@
    "career": {},
    "game_logs": {},
    "postseason_game_logs": {},
+   "awards": [],
    "has_mlb_stats": false,
    "season_stat_teams": [],
    "postseason_stat_teams": [],
@@ -51,6 +52,7 @@
    "career": {},
    "game_logs": {},
    "postseason_game_logs": {},
+   "awards": [],
    "has_mlb_stats": false,
    "season_stat_teams": [],
    "postseason_stat_teams": [],
@@ -5409,6 +5411,7 @@
     ]
    },
    "postseason_game_logs": {},
+   "awards": [],
    "has_mlb_stats": true,
    "season_stat_teams": [
     {
@@ -6696,6 +6699,28 @@
     ]
    },
    "postseason_game_logs": {},
+   "awards": [
+    {
+     "key": "wbcbest9",
+     "season": "2017",
+     "name_en": "WBC All-Tournament Team",
+     "team": {
+      "id": 843,
+      "name_en": "Japan",
+      "name_ja": "日本代表"
+     }
+    },
+    {
+     "key": "as",
+     "season": "2023",
+     "name_en": "NL All-Star",
+     "team": {
+      "id": 121,
+      "name_en": "New York Mets",
+      "name_ja": "メッツ"
+     }
+    }
+   ],
    "has_mlb_stats": true,
    "season_stat_teams": [
     {
@@ -6739,6 +6764,7 @@
    "career": {},
    "game_logs": {},
    "postseason_game_logs": {},
+   "awards": [],
    "has_mlb_stats": false,
    "season_stat_teams": [],
    "postseason_stat_teams": [],
@@ -9820,6 +9846,18 @@
     ]
    },
    "postseason_game_logs": {},
+   "awards": [
+    {
+     "key": "wbcbest9",
+     "season": "2023",
+     "name_en": "WBC All-Tournament Team",
+     "team": {
+      "id": 843,
+      "name_en": "Japan",
+      "name_ja": "日本代表"
+     }
+    }
+   ],
    "has_mlb_stats": true,
    "season_stat_teams": [
     {
@@ -14524,6 +14562,18 @@
      }
     ]
    },
+   "awards": [
+    {
+     "key": "as",
+     "season": "2026",
+     "name_en": "AL All-Star",
+     "team": {
+      "id": 145,
+      "name_en": "Chicago White Sox",
+      "name_ja": "ホワイトソックス"
+     }
+    }
+   ],
    "has_mlb_stats": true,
    "season_stat_teams": [
     {
@@ -15148,6 +15198,7 @@
     ]
    },
    "postseason_game_logs": {},
+   "awards": [],
    "has_mlb_stats": true,
    "season_stat_teams": [
     {
@@ -16276,6 +16327,18 @@
      }
     ]
    },
+   "awards": [
+    {
+     "key": "wschamp",
+     "season": "2025",
+     "name_en": "World Series Championship",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    }
+   ],
    "has_mlb_stats": true,
    "season_stat_teams": [
     {
@@ -21352,6 +21415,7 @@
      }
     ]
    },
+   "awards": [],
    "has_mlb_stats": true,
    "season_stat_teams": [
     {
@@ -26879,6 +26943,408 @@
      }
     ]
    },
+   "awards": [
+    {
+     "key": "roy",
+     "season": "2018",
+     "name_en": "Jackie Robinson AL Rookie of the Year",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "mvp",
+     "season": "2021",
+     "name_en": "AL MVP",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "pcpoy",
+     "season": "2021",
+     "name_en": "MLB Players Choice Player of the Year",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "pcop",
+     "season": "2021",
+     "name_en": "MLB Players Choice AL Outstanding Player",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "dh",
+     "season": "2021",
+     "name_en": "Edgar Martinez Outstanding DH of the Year",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "ss",
+     "season": "2021",
+     "name_en": "AL Silver Slugger",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "as",
+     "season": "2021",
+     "name_en": "AL All-Star",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "allmlb1",
+     "season": "2021",
+     "name_en": "All-MLB First Team",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "allmlb2",
+     "season": "2021",
+     "name_en": "All-MLB Second Team",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "dh",
+     "season": "2022",
+     "name_en": "Edgar Martinez Outstanding DH of the Year",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "as",
+     "season": "2022",
+     "name_en": "AL All-Star",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "allmlb1",
+     "season": "2022",
+     "name_en": "All-MLB First Team",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "allmlb2",
+     "season": "2022",
+     "name_en": "All-MLB Second Team",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "mvp",
+     "season": "2023",
+     "name_en": "AL MVP",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "pcop",
+     "season": "2023",
+     "name_en": "MLB Players Choice AL Outstanding Player",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "haa",
+     "season": "2023",
+     "name_en": "AL Hank Aaron Award",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "dh",
+     "season": "2023",
+     "name_en": "Edgar Martinez Outstanding DH of the Year",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "ss",
+     "season": "2023",
+     "name_en": "AL Silver Slugger",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "as",
+     "season": "2023",
+     "name_en": "AL All-Star",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "allmlb1",
+     "season": "2023",
+     "name_en": "All-MLB First Team",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "wbcmvp",
+     "season": "2023",
+     "name_en": "World Baseball Classic MVP",
+     "team": {
+      "id": 843,
+      "name_en": "Japan",
+      "name_ja": "日本代表"
+     }
+    },
+    {
+     "key": "wbcbest9",
+     "season": "2023",
+     "name_en": "WBC All-Tournament Team",
+     "team": {
+      "id": 843,
+      "name_en": "Japan",
+      "name_ja": "日本代表"
+     }
+    },
+    {
+     "key": "mvp",
+     "season": "2024",
+     "name_en": "NL MVP",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "pcop",
+     "season": "2024",
+     "name_en": "MLB Players Choice NL Outstanding Player",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "haa",
+     "season": "2024",
+     "name_en": "NL Hank Aaron Award",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "dh",
+     "season": "2024",
+     "name_en": "Edgar Martinez Outstanding DH of the Year",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "ss",
+     "season": "2024",
+     "name_en": "NL Silver Slugger",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "as",
+     "season": "2024",
+     "name_en": "NL All-Star",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "allmlb1",
+     "season": "2024",
+     "name_en": "All-MLB First Team",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "wschamp",
+     "season": "2024",
+     "name_en": "World Series Championship",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "mvp",
+     "season": "2025",
+     "name_en": "NL MVP",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "haa",
+     "season": "2025",
+     "name_en": "NL Hank Aaron Award",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "dh",
+     "season": "2025",
+     "name_en": "Edgar Martinez Outstanding DH of the Year",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "ss",
+     "season": "2025",
+     "name_en": "NL Silver Slugger",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "as",
+     "season": "2025",
+     "name_en": "NL All-Star",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "allmlb1",
+     "season": "2025",
+     "name_en": "All-MLB First Team",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "lcsmvp",
+     "season": "2025",
+     "name_en": "NLCS MVP",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "wschamp",
+     "season": "2025",
+     "name_en": "World Series Championship",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "as",
+     "season": "2026",
+     "name_en": "NL All-Star",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "wbcbest9",
+     "season": "2026",
+     "name_en": "WBC All-Tournament Team",
+     "team": {
+      "id": 843,
+      "name_en": "Japan",
+      "name_ja": "日本代表"
+     }
+    }
+   ],
    "has_mlb_stats": true,
    "season_stat_teams": [
     {
@@ -28058,6 +28524,28 @@
     ]
    },
    "postseason_game_logs": {},
+   "awards": [
+    {
+     "key": "as",
+     "season": "2024",
+     "name_en": "NL All-Star",
+     "team": {
+      "id": 112,
+      "name_en": "Chicago Cubs",
+      "name_ja": "カブス"
+     }
+    },
+    {
+     "key": "allmlb2",
+     "season": "2024",
+     "name_en": "All-MLB Second Team",
+     "team": {
+      "id": 112,
+      "name_en": "Chicago Cubs",
+      "name_ja": "カブス"
+     }
+    }
+   ],
    "has_mlb_stats": true,
    "season_stat_teams": [
     {
@@ -28955,6 +29443,7 @@
     ]
    },
    "postseason_game_logs": {},
+   "awards": [],
    "has_mlb_stats": true,
    "season_stat_teams": [
     {
@@ -28994,6 +29483,7 @@
    "career": {},
    "game_logs": {},
    "postseason_game_logs": {},
+   "awards": [],
    "has_mlb_stats": false,
    "season_stat_teams": [],
    "postseason_stat_teams": [],
@@ -30027,6 +30517,7 @@
     ]
    },
    "postseason_game_logs": {},
+   "awards": [],
    "has_mlb_stats": true,
    "season_stat_teams": [
     {
@@ -31188,6 +31679,88 @@
      }
     ]
    },
+   "awards": [
+    {
+     "key": "wschamp",
+     "season": "2024",
+     "name_en": "World Series Championship",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "as",
+     "season": "2025",
+     "name_en": "NL All-Star",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "allmlb1",
+     "season": "2025",
+     "name_en": "All-MLB First Team",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "wsmvp",
+     "season": "2025",
+     "name_en": "Willie Mays World Series MVP",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "baberuth",
+     "season": "2025",
+     "name_en": "Babe Ruth Award",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "wschamp",
+     "season": "2025",
+     "name_en": "World Series Championship",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "as",
+     "season": "2026",
+     "name_en": "NL All-Star",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "allmlb2",
+     "season": "2026",
+     "name_en": "All-MLB Second Team",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    }
+   ],
    "has_mlb_stats": true,
    "season_stat_teams": [
     {
@@ -31288,6 +31861,68 @@
    },
    "game_logs": {},
    "postseason_game_logs": {},
+   "awards": [
+    {
+     "key": "as",
+     "season": "2012",
+     "name_en": "AL All-Star",
+     "team": {
+      "id": 140,
+      "name_en": "Texas Rangers",
+      "name_ja": "レンジャーズ"
+     }
+    },
+    {
+     "key": "as",
+     "season": "2013",
+     "name_en": "AL All-Star",
+     "team": {
+      "id": 140,
+      "name_en": "Texas Rangers",
+      "name_ja": "レンジャーズ"
+     }
+    },
+    {
+     "key": "as",
+     "season": "2014",
+     "name_en": "AL All-Star",
+     "team": {
+      "id": 140,
+      "name_en": "Texas Rangers",
+      "name_ja": "レンジャーズ"
+     }
+    },
+    {
+     "key": "as",
+     "season": "2017",
+     "name_en": "AL All-Star",
+     "team": {
+      "id": 140,
+      "name_en": "Texas Rangers",
+      "name_ja": "レンジャーズ"
+     }
+    },
+    {
+     "key": "allmlb1",
+     "season": "2020",
+     "name_en": "All-MLB First Team",
+     "team": {
+      "id": 112,
+      "name_en": "Chicago Cubs",
+      "name_ja": "カブス"
+     }
+    },
+    {
+     "key": "as",
+     "season": "2021",
+     "name_en": "NL All-Star",
+     "team": {
+      "id": 135,
+      "name_en": "San Diego Padres",
+      "name_ja": "パドレス"
+     }
+    }
+   ],
    "has_mlb_stats": false,
    "season_stat_teams": [],
    "postseason_stat_teams": [],
@@ -33263,6 +33898,7 @@
      }
     ]
    },
+   "awards": [],
    "has_mlb_stats": true,
    "season_stat_teams": [
     {
@@ -33920,6 +34556,28 @@
     ]
    },
    "postseason_game_logs": {},
+   "awards": [
+    {
+     "key": "as",
+     "season": "2021",
+     "name_en": "AL All-Star",
+     "team": {
+      "id": 136,
+      "name_en": "Seattle Mariners",
+      "name_ja": "マリナーズ"
+     }
+    },
+    {
+     "key": "as",
+     "season": "2025",
+     "name_en": "AL All-Star",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    }
+   ],
    "has_mlb_stats": true,
    "season_stat_teams": [
     {
@@ -39300,6 +39958,7 @@
     ]
    },
    "postseason_game_logs": {},
+   "awards": [],
    "has_mlb_stats": true,
    "season_stat_teams": [
     {
@@ -40587,6 +41246,28 @@
     ]
    },
    "postseason_game_logs": {},
+   "awards": [
+    {
+     "key": "wbcbest9",
+     "season": "2017",
+     "name_en": "WBC All-Tournament Team",
+     "team": {
+      "id": 843,
+      "name_en": "Japan",
+      "name_ja": "日本代表"
+     }
+    },
+    {
+     "key": "as",
+     "season": "2023",
+     "name_en": "NL All-Star",
+     "team": {
+      "id": 121,
+      "name_en": "New York Mets",
+      "name_ja": "メッツ"
+     }
+    }
+   ],
    "has_mlb_stats": true,
    "season_stat_teams": [
     {
@@ -43684,6 +44365,18 @@
     ]
    },
    "postseason_game_logs": {},
+   "awards": [
+    {
+     "key": "wbcbest9",
+     "season": "2023",
+     "name_en": "WBC All-Tournament Team",
+     "team": {
+      "id": 843,
+      "name_en": "Japan",
+      "name_ja": "日本代表"
+     }
+    }
+   ],
    "has_mlb_stats": true,
    "season_stat_teams": [
     {
@@ -48388,6 +49081,18 @@
      }
     ]
    },
+   "awards": [
+    {
+     "key": "as",
+     "season": "2026",
+     "name_en": "AL All-Star",
+     "team": {
+      "id": 145,
+      "name_en": "Chicago White Sox",
+      "name_ja": "ホワイトソックス"
+     }
+    }
+   ],
    "has_mlb_stats": true,
    "season_stat_teams": [
     {
@@ -49012,6 +49717,7 @@
     ]
    },
    "postseason_game_logs": {},
+   "awards": [],
    "has_mlb_stats": true,
    "season_stat_teams": [
     {
@@ -50140,6 +50846,18 @@
      }
     ]
    },
+   "awards": [
+    {
+     "key": "wschamp",
+     "season": "2025",
+     "name_en": "World Series Championship",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    }
+   ],
    "has_mlb_stats": true,
    "season_stat_teams": [
     {
@@ -55216,6 +55934,7 @@
      }
     ]
    },
+   "awards": [],
    "has_mlb_stats": true,
    "season_stat_teams": [
     {
@@ -60743,6 +61462,408 @@
      }
     ]
    },
+   "awards": [
+    {
+     "key": "roy",
+     "season": "2018",
+     "name_en": "Jackie Robinson AL Rookie of the Year",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "mvp",
+     "season": "2021",
+     "name_en": "AL MVP",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "pcpoy",
+     "season": "2021",
+     "name_en": "MLB Players Choice Player of the Year",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "pcop",
+     "season": "2021",
+     "name_en": "MLB Players Choice AL Outstanding Player",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "dh",
+     "season": "2021",
+     "name_en": "Edgar Martinez Outstanding DH of the Year",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "ss",
+     "season": "2021",
+     "name_en": "AL Silver Slugger",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "as",
+     "season": "2021",
+     "name_en": "AL All-Star",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "allmlb1",
+     "season": "2021",
+     "name_en": "All-MLB First Team",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "allmlb2",
+     "season": "2021",
+     "name_en": "All-MLB Second Team",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "dh",
+     "season": "2022",
+     "name_en": "Edgar Martinez Outstanding DH of the Year",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "as",
+     "season": "2022",
+     "name_en": "AL All-Star",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "allmlb1",
+     "season": "2022",
+     "name_en": "All-MLB First Team",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "allmlb2",
+     "season": "2022",
+     "name_en": "All-MLB Second Team",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "mvp",
+     "season": "2023",
+     "name_en": "AL MVP",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "pcop",
+     "season": "2023",
+     "name_en": "MLB Players Choice AL Outstanding Player",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "haa",
+     "season": "2023",
+     "name_en": "AL Hank Aaron Award",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "dh",
+     "season": "2023",
+     "name_en": "Edgar Martinez Outstanding DH of the Year",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "ss",
+     "season": "2023",
+     "name_en": "AL Silver Slugger",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "as",
+     "season": "2023",
+     "name_en": "AL All-Star",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "allmlb1",
+     "season": "2023",
+     "name_en": "All-MLB First Team",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    },
+    {
+     "key": "wbcmvp",
+     "season": "2023",
+     "name_en": "World Baseball Classic MVP",
+     "team": {
+      "id": 843,
+      "name_en": "Japan",
+      "name_ja": "日本代表"
+     }
+    },
+    {
+     "key": "wbcbest9",
+     "season": "2023",
+     "name_en": "WBC All-Tournament Team",
+     "team": {
+      "id": 843,
+      "name_en": "Japan",
+      "name_ja": "日本代表"
+     }
+    },
+    {
+     "key": "mvp",
+     "season": "2024",
+     "name_en": "NL MVP",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "pcop",
+     "season": "2024",
+     "name_en": "MLB Players Choice NL Outstanding Player",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "haa",
+     "season": "2024",
+     "name_en": "NL Hank Aaron Award",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "dh",
+     "season": "2024",
+     "name_en": "Edgar Martinez Outstanding DH of the Year",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "ss",
+     "season": "2024",
+     "name_en": "NL Silver Slugger",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "as",
+     "season": "2024",
+     "name_en": "NL All-Star",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "allmlb1",
+     "season": "2024",
+     "name_en": "All-MLB First Team",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "wschamp",
+     "season": "2024",
+     "name_en": "World Series Championship",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "mvp",
+     "season": "2025",
+     "name_en": "NL MVP",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "haa",
+     "season": "2025",
+     "name_en": "NL Hank Aaron Award",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "dh",
+     "season": "2025",
+     "name_en": "Edgar Martinez Outstanding DH of the Year",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "ss",
+     "season": "2025",
+     "name_en": "NL Silver Slugger",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "as",
+     "season": "2025",
+     "name_en": "NL All-Star",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "allmlb1",
+     "season": "2025",
+     "name_en": "All-MLB First Team",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "lcsmvp",
+     "season": "2025",
+     "name_en": "NLCS MVP",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "wschamp",
+     "season": "2025",
+     "name_en": "World Series Championship",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "as",
+     "season": "2026",
+     "name_en": "NL All-Star",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "wbcbest9",
+     "season": "2026",
+     "name_en": "WBC All-Tournament Team",
+     "team": {
+      "id": 843,
+      "name_en": "Japan",
+      "name_ja": "日本代表"
+     }
+    }
+   ],
    "has_mlb_stats": true,
    "season_stat_teams": [
     {
@@ -61922,6 +63043,28 @@
     ]
    },
    "postseason_game_logs": {},
+   "awards": [
+    {
+     "key": "as",
+     "season": "2024",
+     "name_en": "NL All-Star",
+     "team": {
+      "id": 112,
+      "name_en": "Chicago Cubs",
+      "name_ja": "カブス"
+     }
+    },
+    {
+     "key": "allmlb2",
+     "season": "2024",
+     "name_en": "All-MLB Second Team",
+     "team": {
+      "id": 112,
+      "name_en": "Chicago Cubs",
+      "name_ja": "カブス"
+     }
+    }
+   ],
    "has_mlb_stats": true,
    "season_stat_teams": [
     {
@@ -62819,6 +63962,7 @@
     ]
    },
    "postseason_game_logs": {},
+   "awards": [],
    "has_mlb_stats": true,
    "season_stat_teams": [
     {
@@ -63864,6 +65008,7 @@
     ]
    },
    "postseason_game_logs": {},
+   "awards": [],
    "has_mlb_stats": true,
    "season_stat_teams": [
     {
@@ -65025,6 +66170,88 @@
      }
     ]
    },
+   "awards": [
+    {
+     "key": "wschamp",
+     "season": "2024",
+     "name_en": "World Series Championship",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "as",
+     "season": "2025",
+     "name_en": "NL All-Star",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "allmlb1",
+     "season": "2025",
+     "name_en": "All-MLB First Team",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "wsmvp",
+     "season": "2025",
+     "name_en": "Willie Mays World Series MVP",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "baberuth",
+     "season": "2025",
+     "name_en": "Babe Ruth Award",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "wschamp",
+     "season": "2025",
+     "name_en": "World Series Championship",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "as",
+     "season": "2026",
+     "name_en": "NL All-Star",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    },
+    {
+     "key": "allmlb2",
+     "season": "2026",
+     "name_en": "All-MLB Second Team",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     }
+    }
+   ],
    "has_mlb_stats": true,
    "season_stat_teams": [
     {
@@ -67006,6 +68233,7 @@
      }
     ]
    },
+   "awards": [],
    "has_mlb_stats": true,
    "season_stat_teams": [
     {
@@ -67663,6 +68891,28 @@
     ]
    },
    "postseason_game_logs": {},
+   "awards": [
+    {
+     "key": "as",
+     "season": "2021",
+     "name_en": "AL All-Star",
+     "team": {
+      "id": 136,
+      "name_en": "Seattle Mariners",
+      "name_ja": "マリナーズ"
+     }
+    },
+    {
+     "key": "as",
+     "season": "2025",
+     "name_en": "AL All-Star",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     }
+    }
+   ],
    "has_mlb_stats": true,
    "season_stat_teams": [
     {
@@ -67712,6 +68962,7 @@
    "career": {},
    "game_logs": {},
    "postseason_game_logs": {},
+   "awards": [],
    "has_mlb_stats": false,
    "season_stat_teams": [],
    "postseason_stat_teams": [],
@@ -67739,6 +68990,7 @@
    "career": {},
    "game_logs": {},
    "postseason_game_logs": {},
+   "awards": [],
    "has_mlb_stats": false,
    "season_stat_teams": [],
    "postseason_stat_teams": [],
@@ -67766,6 +69018,7 @@
    "career": {},
    "game_logs": {},
    "postseason_game_logs": {},
+   "awards": [],
    "has_mlb_stats": false,
    "season_stat_teams": [],
    "postseason_stat_teams": [],
@@ -67793,6 +69046,7 @@
    "career": {},
    "game_logs": {},
    "postseason_game_logs": {},
+   "awards": [],
    "has_mlb_stats": false,
    "season_stat_teams": [],
    "postseason_stat_teams": [],
@@ -67872,6 +69126,68 @@
    },
    "game_logs": {},
    "postseason_game_logs": {},
+   "awards": [
+    {
+     "key": "as",
+     "season": "2012",
+     "name_en": "AL All-Star",
+     "team": {
+      "id": 140,
+      "name_en": "Texas Rangers",
+      "name_ja": "レンジャーズ"
+     }
+    },
+    {
+     "key": "as",
+     "season": "2013",
+     "name_en": "AL All-Star",
+     "team": {
+      "id": 140,
+      "name_en": "Texas Rangers",
+      "name_ja": "レンジャーズ"
+     }
+    },
+    {
+     "key": "as",
+     "season": "2014",
+     "name_en": "AL All-Star",
+     "team": {
+      "id": 140,
+      "name_en": "Texas Rangers",
+      "name_ja": "レンジャーズ"
+     }
+    },
+    {
+     "key": "as",
+     "season": "2017",
+     "name_en": "AL All-Star",
+     "team": {
+      "id": 140,
+      "name_en": "Texas Rangers",
+      "name_ja": "レンジャーズ"
+     }
+    },
+    {
+     "key": "allmlb1",
+     "season": "2020",
+     "name_en": "All-MLB First Team",
+     "team": {
+      "id": 112,
+      "name_en": "Chicago Cubs",
+      "name_ja": "カブス"
+     }
+    },
+    {
+     "key": "as",
+     "season": "2021",
+     "name_en": "NL All-Star",
+     "team": {
+      "id": 135,
+      "name_en": "San Diego Padres",
+      "name_ja": "パドレス"
+     }
+    }
+   ],
    "has_mlb_stats": false,
    "season_stat_teams": [],
    "postseason_stat_teams": [],
