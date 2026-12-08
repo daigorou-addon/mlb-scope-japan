@@ -99,12 +99,51 @@ MAJOR_AWARDS = [
 AWARD_KEY_BY_ID = {aid: key for key, ids in MAJOR_AWARDS for aid in ids}
 AWARD_ORDER = {key: i for i, (key, _ids) in enumerate(MAJOR_AWARDS)}
 
+# 記録タイトル（リーグ1位）の定義。MLBにはNPB式の公式タイトル表彰が
+# 無く awards には入らないため、シーズン別のリーグリーダーボード
+# （/stats/leaders）から「その年にリーグ1位だった部門」を判定して
+# awards に混ぜる。率部門（打率・防御率）は、リーダーボード側が規定
+# 打席・規定投球回に到達した選手だけを並べる（実データで未到達者の
+# 除外を確認済み）ので、その資格判定をそのまま使う。同点1位（タイ）
+# も rank=1 として返るのでタイトルに数える。キーは画面側の i18n
+# 辞書（award_<key>）と対応。英語表示の name_en は API の正式名では
+# なく「AL Home Run King」のような組み立て表記にし、データには
+# rec=True の印を付けて表彰と区別できるようにする。
+RECORD_TITLES = [
+    # (key, API の leaderCategory, グループ, 英語名の部品)
+    ("avg",  "battingAverage",   "hitting",  "Batting Champion"),
+    ("hr",   "homeRuns",         "hitting",  "Home Run King"),
+    ("rbi",  "runsBattedIn",     "hitting",  "RBI Leader"),
+    ("hits", "hits",             "hitting",  "Hits Leader"),
+    ("sb",   "stolenBases",      "hitting",  "Stolen Base Leader"),
+    ("era",  "earnedRunAverage", "pitching", "ERA Leader"),
+    ("wins", "wins",             "pitching", "Wins Leader"),
+    ("so",   "strikeOuts",       "pitching", "Strikeout Leader"),
+    ("sv",   "saves",            "pitching", "Saves Leader"),
+]
+RECORD_KEY_BY_CAT = {cat.lower(): key for key, cat, _g, _e in RECORD_TITLES}
+RECORD_EN = {key: en for key, _c, _g, en in RECORD_TITLES}
+LEAGUE_ABBR = {103: "AL", 104: "NL"}
+
+# 同一シーズン内での表示順。表彰（MAJOR_AWARDS の定義順）の新人王の
+# 次に記録タイトルを挟む。三冠王は記録タイトルの先頭に置く。
+RECORD_ORDER_KEYS = ["triplecrown"] + [k for k, _c, _g, _e in RECORD_TITLES]
+TITLE_ORDER = {}
+_i = 0
+for _key, _ids in MAJOR_AWARDS:
+    if _key == "pcpoy":
+        for _rk in RECORD_ORDER_KEYS:
+            TITLE_ORDER[_rk] = _i
+            _i += 1
+    TITLE_ORDER[_key] = _i
+    _i += 1
+
 
 def fetch_player_awards(pid, teams_dict):
     """選手の受賞履歴から主要タイトルだけを抜いて時系列で返す。
 
     戻り値: [{"key", "season", "name_en", "team"}]（season 昇順、
-    同一シーズン内は MAJOR_AWARDS の定義順）。同一タイトル・同一
+    同一シーズン内は TITLE_ORDER の定義順）。同一タイトル・同一
     シーズン・同一チームの重複（例：WBCベストナインに投手・DHの
     両方で選出された大谷の2023年分が2件返る）は1件にまとめる。
     チームは awards の team（id と teamName のみで name が無い）を
@@ -137,7 +176,77 @@ def fetch_player_awards(pid, teams_dict):
             team = None
         out.append({"key": key, "season": season,
                     "name_en": a.get("name"), "team": team})
-    out.sort(key=lambda x: (x["season"] or "", AWARD_ORDER[x["key"]]))
+    out.sort(key=lambda x: (x["season"] or "", TITLE_ORDER[x["key"]]))
+    return out
+
+
+def fetch_record_titles(player_ids, first_season, last_season, teams_dict):
+    """各選手がリーグ1位になった部門（記録タイトル）を全シーズン分返す。
+
+    戻り値: {pid: [{"key", "season", "name_en", "team", "rec"}]}。
+    シーズン×リーグ×打撃/投球の4リクエストで9部門をまとめて取り、
+    rank=1 の選手だけを拾う（limit=10 は同点1位を取りこぼさないため）。
+    打率・本塁打・打点の3部門を同じ年に同じリーグで取った場合は
+    「三冠王」も追加する。
+    """
+    by_player = {}
+    seen = set()
+    cats_by_group = {}
+    for _key, cat, group, _en in RECORD_TITLES:
+        cats_by_group.setdefault(group, []).append(cat)
+    for season in range(first_season, last_season + 1):
+        for league_id in (103, 104):
+            for group, cats in cats_by_group.items():
+                data = get(f"/stats/leaders?leaderCategories={','.join(cats)}"
+                           f"&season={season}&leagueId={league_id}"
+                           f"&statGroup={group}&limit=10")
+                for board in data.get("leagueLeaders", []):
+                    key = RECORD_KEY_BY_CAT.get(
+                        (board.get("leaderCategory") or "").lower())
+                    if not key:
+                        continue
+                    for leader in board.get("leaders", []):
+                        pid = (leader.get("person") or {}).get("id")
+                        if leader.get("rank") != 1 or pid not in player_ids:
+                            continue
+                        dedup = (pid, season, key)
+                        if dedup in seen:
+                            continue
+                        seen.add(dedup)
+                        by_player.setdefault(pid, []).append({
+                            "key": key, "season": str(season),
+                            "name_en": f"{LEAGUE_ABBR[league_id]} "
+                                       f"{RECORD_EN[key]}",
+                            "team": team_ref(leader.get("team"), teams_dict),
+                            "rec": True,
+                            "_league": league_id,
+                        })
+                time.sleep(0.1)
+    # 三冠王（打率・本塁打・打点の3部門を同じ年・同じリーグで1位）
+    for pid, entries in by_player.items():
+        by_season_league = {}
+        for e in entries:
+            by_season_league.setdefault((e["season"], e["_league"]),
+                                        []).append(e)
+        for (season, league_id), es in by_season_league.items():
+            if {"avg", "hr", "rbi"} <= {e["key"] for e in es}:
+                team = next((e["team"] for e in es if e["key"] == "avg"),
+                            es[0]["team"])
+                entries.append({
+                    "key": "triplecrown", "season": season,
+                    "name_en": f"{LEAGUE_ABBR[league_id]} Triple Crown",
+                    "team": team, "rec": True, "_league": league_id,
+                })
+    for entries in by_player.values():
+        for e in entries:
+            del e["_league"]
+    return by_player
+
+
+def merge_titles(awards, records):
+    """表彰と記録タイトルを時系列（同一シーズンは TITLE_ORDER 順）に混ぜる。"""
+    out = awards + records
+    out.sort(key=lambda x: (x["season"] or "", TITLE_ORDER[x["key"]]))
     return out
 
 
@@ -730,6 +839,26 @@ def main():
     discovered = [p for p in all_players if p.get("birthCountry") == "Japan"]
     print(f"discovered: {len(discovered)} Japan-born players (of {len(all_players)})")
 
+    # 記録タイトル（リーグ1位）の棚卸し。対象選手のデビュー年から対象
+    # シーズンまでを走査する。対象シーズンが進行中の年（11月より前）
+    # なら、その年はまだ確定していないので前年までに留める（シーズン
+    # 途中の順位でタイトルが付いたり消えたりしないように）。
+    debut_years = [int(p["mlbDebutDate"][:4]) for p in discovered
+                   if p.get("mlbDebutDate")]
+    first_title_season = min(debut_years) if debut_years else int(season)
+    last_title_season = int(season)
+    _now = datetime.now(JST)
+    if last_title_season == _now.year and _now.month < 11:
+        last_title_season -= 1
+    record_titles = {}
+    if first_title_season <= last_title_season:
+        record_titles = fetch_record_titles(
+            {p["id"] for p in discovered},
+            first_title_season, last_title_season, teams_dict)
+        print(f"record titles {first_title_season}-{last_title_season}: " +
+              ", ".join(f"{pid}={len(v)}" for pid, v in
+                        sorted(record_titles.items())))
+
     players = []
     for p in sorted(discovered, key=lambda x: x["fullName"]):
         pid = p["id"]
@@ -758,7 +887,10 @@ def main():
             "game_logs": {},         # レギュラー {hitting: [...], pitching: [...]}
             "postseason_game_logs": {},  # ポストシーズンのゲームログ
             # 主要タイトル・表彰（awards から MAJOR_AWARDS 定義で抽出）。
-            "awards": fetch_player_awards(pid, teams_dict),
+            # 記録タイトル（リーグ1位、rec=True の印付き）も同じ配列に
+            # 時系列で混ぜる。
+            "awards": merge_titles(fetch_player_awards(pid, teams_dict),
+                                   record_titles.get(pid, [])),
         }
         for group in ("hitting", "pitching"):
             season_block = fetch_stats_block(pid, "season", group, season, teams_dict)
