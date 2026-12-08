@@ -65,6 +65,82 @@ def stat_teams_of(stats_dict):
     return teams
 
 
+# 主要タイトル・表彰の定義（選手ページの「主要タイトル・表彰」欄用）。
+# /people/{id}/awards の全履歴から、ここに挙げた award id だけを拾う。
+# 週間・月間MVP（ALPOW 等）や Baseball America 系（BAMLART 等）、球団内の
+# 表彰（TEXPOY 等）は「主要タイトル」ではないので含めない。並びは
+# 同一シーズン内での表示順（権威の高いものから）。キーは画面側の
+# i18n 辞書（award_<key>）と対応する。英語表示は API の正式名
+# （name_en）をそのまま使う。
+# サイヤング賞・ゴールドグラブ・カムバック賞・最優秀リリーフ賞は
+# 現対象19人では受賞実績がまだ無いが、将来の受賞に備えて定義に含める。
+MAJOR_AWARDS = [
+    ("mvp",      ["ALMVP", "NLMVP"]),
+    ("cy",       ["ALCY", "NLCY", "MLBCY"]),
+    ("roy",      ["ALROY", "NLROY", "MLBROY"]),
+    ("pcpoy",    ["MLBPCPOY"]),
+    ("pcop",     ["MLBPCALOP", "MLBPCNLOP"]),
+    ("haa",      ["ALHAA", "NLHAA"]),
+    ("dh",       ["DHOY"]),
+    ("ss",       ["ALSS", "NLSS"]),
+    ("gg",       ["ALGG", "NLGG", "MLGG"]),
+    ("as",       ["ALAS", "NLAS"]),
+    ("allmlb1",  ["MLBAFIRST"]),
+    ("allmlb2",  ["MLBSECOND"]),
+    ("comeback", ["ALCPOY", "NLCPOY"]),
+    ("reliever", ["ALREL", "NLREL"]),
+    ("lcsmvp",   ["ALCSMVP", "NLCSMVP"]),
+    ("wsmvp",    ["WSMVP"]),
+    ("baberuth", ["BABERUTH"]),
+    ("wschamp",  ["WSCHAMP"]),
+    ("wbcmvp",   ["WBCMVP"]),
+    ("wbcbest9", ["WBCTT"]),
+]
+AWARD_KEY_BY_ID = {aid: key for key, ids in MAJOR_AWARDS for aid in ids}
+AWARD_ORDER = {key: i for i, (key, _ids) in enumerate(MAJOR_AWARDS)}
+
+
+def fetch_player_awards(pid, teams_dict):
+    """選手の受賞履歴から主要タイトルだけを抜いて時系列で返す。
+
+    戻り値: [{"key", "season", "name_en", "team"}]（season 昇順、
+    同一シーズン内は MAJOR_AWARDS の定義順）。同一タイトル・同一
+    シーズン・同一チームの重複（例：WBCベストナインに投手・DHの
+    両方で選出された大谷の2023年分が2件返る）は1件にまとめる。
+    チームは awards の team（id と teamName のみで name が無い）を
+    辞書で引き直して通常の team_ref 形にする。日本代表（WBC）は
+    辞書に無いので API の表記を使い、日本語名だけ「日本代表」にする。
+    """
+    data = get(f"/people/{pid}/awards")
+    seen = set()
+    out = []
+    for a in data.get("awards", []):
+        key = AWARD_KEY_BY_ID.get(a.get("id"))
+        if not key:
+            continue
+        season = a.get("season")
+        team_obj = a.get("team") or {}
+        tid = team_obj.get("id")
+        dedup = (key, season, tid)
+        if dedup in seen:
+            continue
+        seen.add(dedup)
+        if tid is not None and str(tid) in teams_dict:
+            team = {"id": tid,
+                    "name_en": teams_dict[str(tid)]["name_en"],
+                    "name_ja": teams_dict[str(tid)]["name_ja"]}
+        elif team_obj:
+            name_en = team_obj.get("teamName") or team_obj.get("name") or ""
+            team = {"id": tid, "name_en": name_en,
+                    "name_ja": "日本代表" if name_en == "Japan" else name_en}
+        else:
+            team = None
+        out.append({"key": key, "season": season,
+                    "name_en": a.get("name"), "team": team})
+    out.sort(key=lambda x: (x["season"] or "", AWARD_ORDER[x["key"]]))
+    return out
+
+
 LEAGUE_JA = {103: "アメリカンリーグ", 104: "ナショナルリーグ"}
 DIVISION_JA = {200: "西地区", 201: "東地区", 202: "中地区",
                203: "西地区", 204: "東地区", 205: "中地区"}
@@ -681,6 +757,8 @@ def main():
             "career": {},            # 通算（レギュラーシーズンの通算）
             "game_logs": {},         # レギュラー {hitting: [...], pitching: [...]}
             "postseason_game_logs": {},  # ポストシーズンのゲームログ
+            # 主要タイトル・表彰（awards から MAJOR_AWARDS 定義で抽出）。
+            "awards": fetch_player_awards(pid, teams_dict),
         }
         for group in ("hitting", "pitching"):
             season_block = fetch_stats_block(pid, "season", group, season, teams_dict)
@@ -710,7 +788,8 @@ def main():
         row["spring_stat_teams"] = stat_teams_of(row["spring_stats"])
         players.append(row)
         print(f"  {pid} {p['fullName']:<20} stats={list(row['season_stats'])} "
-              f"logs={ {g: len(v) for g, v in row['game_logs'].items()} }")
+              f"logs={ {g: len(v) for g, v in row['game_logs'].items()} } "
+              f"awards={len(row['awards'])}")
 
     active = [p for p in players if p["has_mlb_stats"]]
     waiting = [p for p in players if not p["has_mlb_stats"]]
