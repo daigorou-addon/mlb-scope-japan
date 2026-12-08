@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T15:27:42+09:00",
+ "generated_at": "2026-12-08T19:12:26+09:00",
  "season": "2026",
  "source": "MLB Stats API (statsapi.mlb.com) / MLB Advanced Media",
  "players": [
@@ -27085,6 +27085,17 @@
      }
     },
     {
+     "key": "hr",
+     "season": "2023",
+     "name_en": "AL Home Run King",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     },
+     "rec": true
+    },
+    {
      "key": "pcop",
      "season": "2023",
      "name_en": "MLB Players Choice AL Outstanding Player",
@@ -27173,6 +27184,28 @@
       "name_en": "Los Angeles Dodgers",
       "name_ja": "ドジャース"
      }
+    },
+    {
+     "key": "hr",
+     "season": "2024",
+     "name_en": "NL Home Run King",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     },
+     "rec": true
+    },
+    {
+     "key": "rbi",
+     "season": "2024",
+     "name_en": "NL RBI Leader",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     },
+     "rec": true
     },
     {
      "key": "pcop",
@@ -31873,6 +31906,17 @@
      }
     },
     {
+     "key": "so",
+     "season": "2013",
+     "name_en": "AL Strikeout Leader",
+     "team": {
+      "id": 140,
+      "name_en": "Texas Rangers",
+      "name_ja": "レンジャーズ"
+     },
+     "rec": true
+    },
+    {
      "key": "as",
      "season": "2013",
      "name_en": "AL All-Star",
@@ -31901,6 +31945,17 @@
       "name_en": "Texas Rangers",
       "name_ja": "レンジャーズ"
      }
+    },
+    {
+     "key": "wins",
+     "season": "2020",
+     "name_en": "NL Wins Leader",
+     "team": {
+      "id": 112,
+      "name_en": "Chicago Cubs",
+      "name_ja": "カブス"
+     },
+     "rec": true
     },
     {
      "key": "allmlb1",
@@ -61604,6 +61659,17 @@
      }
     },
     {
+     "key": "hr",
+     "season": "2023",
+     "name_en": "AL Home Run King",
+     "team": {
+      "id": 108,
+      "name_en": "Los Angeles Angels",
+      "name_ja": "エンゼルス"
+     },
+     "rec": true
+    },
+    {
      "key": "pcop",
      "season": "2023",
      "name_en": "MLB Players Choice AL Outstanding Player",
@@ -61692,6 +61758,28 @@
       "name_en": "Los Angeles Dodgers",
       "name_ja": "ドジャース"
      }
+    },
+    {
+     "key": "hr",
+     "season": "2024",
+     "name_en": "NL Home Run King",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     },
+     "rec": true
+    },
+    {
+     "key": "rbi",
+     "season": "2024",
+     "name_en": "NL RBI Leader",
+     "team": {
+      "id": 119,
+      "name_en": "Los Angeles Dodgers",
+      "name_ja": "ドジャース"
+     },
+     "rec": true
     },
     {
      "key": "pcop",
@@ -69138,6 +69226,17 @@
      }
     },
     {
+     "key": "so",
+     "season": "2013",
+     "name_en": "AL Strikeout Leader",
+     "team": {
+      "id": 140,
+      "name_en": "Texas Rangers",
+      "name_ja": "レンジャーズ"
+     },
+     "rec": true
+    },
+    {
      "key": "as",
      "season": "2013",
      "name_en": "AL All-Star",
@@ -69166,6 +69265,17 @@
       "name_en": "Texas Rangers",
       "name_ja": "レンジャーズ"
      }
+    },
+    {
+     "key": "wins",
+     "season": "2020",
+     "name_en": "NL Wins Leader",
+     "team": {
+      "id": 112,
+      "name_en": "Chicago Cubs",
+      "name_ja": "カブス"
+     },
+     "rec": true
     },
     {
      "key": "allmlb1",
