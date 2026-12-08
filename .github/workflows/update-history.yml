@@ -1,0 +1,51 @@
+name: Update history archive
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mlb-data-update
+  cancel-in-progress: false
+
+jobs:
+  update-history:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Decide the season (JST)
+        run: |
+          Y=$(TZ=Asia/Tokyo date +%Y)
+          M=$(TZ=Asia/Tokyo date +%m)
+          if [ "$M" = "01" ]; then SEASON=$((Y - 1)); else SEASON=$Y; fi
+          echo "MLB_SEASON=$SEASON" >> "$GITHUB_ENV"
+          echo "Season: $SEASON"
+
+      - name: Rebuild the history archive from the MLB Stats API
+        env:
+          MLB_OUT_DIR: ${{ github.workspace }}/data
+        run: python3 tools/build_dataset.py history "$MLB_SEASON"
+
+      - name: Keep the preview-only fallback files out of production
+        run: rm -f data/dataset.js data/history.js
+
+      - name: Commit and push if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No history changes; nothing to commit."
+          else
+            git commit -m "Update history archive"
+            git push
+          fi
