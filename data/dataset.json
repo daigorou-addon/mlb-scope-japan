@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T03:59:08+09:00",
+ "generated_at": "2026-12-08T19:12:26+09:00",
  "season": "2026",
  "source": "MLB Stats API (statsapi.mlb.com) / MLB Advanced Media",
  "players": [
@@ -92240,6 +92240,45 @@
     "venue_city": "Jupiter, FL"
    },
    {
+    "game_pk": 868560,
+    "start_jst": "2027-02-20T17:33+09:00",
+    "start_tbd": true,
+    "away": {
+     "id": 111,
+     "name_en": "Boston Red Sox",
+     "name_ja": "レッドソックス"
+    },
+    "home": {
+     "id": 139,
+     "name_en": "Tampa Bay Rays",
+     "name_ja": "レイズ"
+    },
+    "venue": "Charlotte Sports Park",
+    "venue_id": 2534,
+    "jp_teams": [
+     {
+      "team": {
+       "id": 111,
+       "name_en": "Boston Red Sox",
+       "name_ja": "レッドソックス"
+      },
+      "is_home": false,
+      "players": [
+       {
+        "id": 807799,
+        "name_ja": "吉田正尚",
+        "name_en": "Masataka Yoshida"
+       }
+      ]
+     }
+    ],
+    "probable_pitchers": {
+     "away": null,
+     "home": null
+    },
+    "venue_city": "Port Charlotte, FL"
+   },
+   {
     "game_pk": 868328,
     "start_jst": "2027-02-20T19:33+09:00",
     "start_tbd": true,
@@ -92321,45 +92360,6 @@
      "home": null
     },
     "venue_city": "Scottsdale, AZ"
-   },
-   {
-    "game_pk": 868560,
-    "start_jst": "2027-02-21T03:05+09:00",
-    "start_tbd": false,
-    "away": {
-     "id": 111,
-     "name_en": "Boston Red Sox",
-     "name_ja": "レッドソックス"
-    },
-    "home": {
-     "id": 139,
-     "name_en": "Tampa Bay Rays",
-     "name_ja": "レイズ"
-    },
-    "venue": "Charlotte Sports Park",
-    "venue_id": 2534,
-    "jp_teams": [
-     {
-      "team": {
-       "id": 111,
-       "name_en": "Boston Red Sox",
-       "name_ja": "レッドソックス"
-      },
-      "is_home": false,
-      "players": [
-       {
-        "id": 807799,
-        "name_ja": "吉田正尚",
-        "name_en": "Masataka Yoshida"
-       }
-      ]
-     }
-    ],
-    "probable_pitchers": {
-     "away": null,
-     "home": null
-    },
-    "venue_city": "Port Charlotte, FL"
    },
    {
     "game_pk": 868558,
@@ -97908,6 +97908,45 @@
     "venue_city": "Peoria, AZ"
    },
    {
+    "game_pk": 868470,
+    "start_jst": "2027-03-05T17:33+09:00",
+    "start_tbd": true,
+    "away": {
+     "id": 111,
+     "name_en": "Boston Red Sox",
+     "name_ja": "レッドソックス"
+    },
+    "home": {
+     "id": 139,
+     "name_en": "Tampa Bay Rays",
+     "name_ja": "レイズ"
+    },
+    "venue": "Charlotte Sports Park",
+    "venue_id": 2534,
+    "jp_teams": [
+     {
+      "team": {
+       "id": 111,
+       "name_en": "Boston Red Sox",
+       "name_ja": "レッドソックス"
+      },
+      "is_home": false,
+      "players": [
+       {
+        "id": 807799,
+        "name_ja": "吉田正尚",
+        "name_en": "Masataka Yoshida"
+       }
+      ]
+     }
+    ],
+    "probable_pitchers": {
+     "away": null,
+     "home": null
+    },
+    "venue_city": "Port Charlotte, FL"
+   },
+   {
     "game_pk": 868462,
     "start_jst": "2027-03-05T17:33+09:00",
     "start_tbd": true,
@@ -98053,45 +98092,6 @@
      "home": null
     },
     "venue_city": "Tempe, AZ"
-   },
-   {
-    "game_pk": 868470,
-    "start_jst": "2027-03-06T03:05+09:00",
-    "start_tbd": false,
-    "away": {
-     "id": 111,
-     "name_en": "Boston Red Sox",
-     "name_ja": "レッドソックス"
-    },
-    "home": {
-     "id": 139,
-     "name_en": "Tampa Bay Rays",
-     "name_ja": "レイズ"
-    },
-    "venue": "Charlotte Sports Park",
-    "venue_id": 2534,
-    "jp_teams": [
-     {
-      "team": {
-       "id": 111,
-       "name_en": "Boston Red Sox",
-       "name_ja": "レッドソックス"
-      },
-      "is_home": false,
-      "players": [
-       {
-        "id": 807799,
-        "name_ja": "吉田正尚",
-        "name_en": "Masataka Yoshida"
-       }
-      ]
-     }
-    ],
-    "probable_pitchers": {
-     "away": null,
-     "home": null
-    },
-    "venue_city": "Port Charlotte, FL"
    },
    {
     "game_pk": 868468,
@@ -104368,6 +104368,50 @@
     "venue_city": "Phoenix, AZ"
    },
    {
+    "game_pk": 868358,
+    "start_jst": "2027-03-20T16:33+09:00",
+    "start_tbd": true,
+    "away": {
+     "id": 141,
+     "name_en": "Toronto Blue Jays",
+     "name_ja": "ブルージェイズ"
+    },
+    "home": {
+     "id": 139,
+     "name_en": "Tampa Bay Rays",
+     "name_ja": "レイズ"
+    },
+    "venue": "Tropicana Field",
+    "venue_id": 12,
+    "jp_teams": [
+     {
+      "team": {
+       "id": 141,
+       "name_en": "Toronto Blue Jays",
+       "name_ja": "ブルージェイズ"
+      },
+      "is_home": false,
+      "players": [
+       {
+        "id": 838343,
+        "name_ja": "平良海馬",
+        "name_en": "Kaima Taira"
+       },
+       {
+        "id": 672960,
+        "name_ja": "岡本和真",
+        "name_en": "Kazuma Okamoto"
+       }
+      ]
+     }
+    ],
+    "probable_pitchers": {
+     "away": null,
+     "home": null
+    },
+    "venue_city": "St. Petersburg, FL"
+   },
+   {
     "game_pk": 868140,
     "start_jst": "2027-03-20T19:33+09:00",
     "start_tbd": true,
@@ -104464,50 +104508,6 @@
      "home": null
     },
     "venue_city": "Scottsdale, AZ"
-   },
-   {
-    "game_pk": 868358,
-    "start_jst": "2027-03-21T02:05+09:00",
-    "start_tbd": false,
-    "away": {
-     "id": 141,
-     "name_en": "Toronto Blue Jays",
-     "name_ja": "ブルージェイズ"
-    },
-    "home": {
-     "id": 139,
-     "name_en": "Tampa Bay Rays",
-     "name_ja": "レイズ"
-    },
-    "venue": "Tropicana Field",
-    "venue_id": 12,
-    "jp_teams": [
-     {
-      "team": {
-       "id": 141,
-       "name_en": "Toronto Blue Jays",
-       "name_ja": "ブルージェイズ"
-      },
-      "is_home": false,
-      "players": [
-       {
-        "id": 838343,
-        "name_ja": "平良海馬",
-        "name_en": "Kaima Taira"
-       },
-       {
-        "id": 672960,
-        "name_ja": "岡本和真",
-        "name_en": "Kazuma Okamoto"
-       }
-      ]
-     }
-    ],
-    "probable_pitchers": {
-     "away": null,
-     "home": null
-    },
-    "venue_city": "St. Petersburg, FL"
    },
    {
     "game_pk": 868354,
